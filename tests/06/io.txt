@@ -1,0 +1,29 @@
+> Welcome to Evolving Spelling Puzzle!
+> 
+> Please enter your guess:
+?  > 
+< hiiii
+> | *H  I  I  I  I
+> 
+> Please enter your guess:
+?  > 
+< heelp
+> | *H  I  I  I  I
+> | *H *E ~E *L  P
+> 
+> Please enter your guess:
+?  > 
+< hallo
+> | *H  I  I  I  I
+> | *H *E ~E *L  P
+> | *H  A *L *L *O
+> 
+> Please enter your guess:
+?  > 
+< hello
+> | *H  I  I  I  I
+> | *H *E ~E *L  P
+> | *H  A *L *L *O
+> | *H *E *L *L *O
+> 
+> Good job! You solved this puzzle!

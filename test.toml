@@ -1,0 +1,69 @@
+[project_definition]
+binary_path = "./a2"
+makefile_path = "."
+make_targets = ["all"]
+project_name = "a2"
+global_timeout = 20
+
+[[testcases]]
+name = "Too many arguments"
+description = "-"
+type = "OrdIO"
+io_file = "./tests/01/io.txt"
+io_prompt = "^\\s*>\\s*$"
+exp_exit_code = 255
+argv = ["snake", "1", "2"]
+
+[[testcases]]
+name = "Solution invalid characters"
+description = "-"
+type = "OrdIO"
+io_file = "./tests/02/io.txt"
+io_prompt = "^\\s*>\\s*$"
+exp_exit_code = 255
+argv = ["sn4ke"]
+
+[[testcases]]
+name = "First try!"
+description = "-"
+type = "OrdIO"
+io_file = "./tests/03/io.txt"
+io_prompt = "^\\s*>\\s*$"
+exp_exit_code = 1
+argv = ["snake"]
+
+[[testcases]]
+name = "Invalid Word! :("
+description = "-"
+type = "OrdIO"
+io_file = "./tests/04/io.txt"
+io_prompt = "^\\s*>\\s*$"
+exp_exit_code = 0
+argv = ["espku", "0"]
+
+[[testcases]]
+name = "Did not guess the word :("
+description = "-"
+type = "OrdIO"
+io_file = "./tests/05/io.txt"
+io_prompt = "^\\s*>\\s*$"
+exp_exit_code = 2
+argv = ["happy"]
+
+[[testcases]]
+name = "Double characters"
+description = "-"
+type = "OrdIO"
+io_file = "./tests/06/io.txt"
+io_prompt = "^\\s*>\\s*$"
+exp_exit_code = 1
+argv = ["hello"]
+
+[[testcases]]
+name = "Color!"
+description = "-"
+type = "OrdIO"
+io_file = "./tests/07/io.txt"
+io_prompt = "^\\s*>\\s*$"
+exp_exit_code = 1
+argv = ["color", "1"]

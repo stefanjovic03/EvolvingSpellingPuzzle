@@ -1,0 +1,1 @@
+> Usage: ./a2 <solution> [optional: color_enabled]

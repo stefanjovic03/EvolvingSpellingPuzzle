@@ -1,0 +1,54 @@
+> Welcome to Evolving Spelling Puzzle!
+> 
+> Please enter your guess:
+?  > 
+< crane
+> |  C  R ~A  N  E
+> 
+> Please enter your guess:
+?  > 
+< magic
+> |  C  R ~A  N  E
+> |  M *A  G  I  C
+> 
+> Please enter your guess:
+?  > 
+< bacon
+> |  C  R ~A  N  E
+> |  M *A  G  I  C
+> |  B *A  C  O  N
+> 
+> Please enter your guess:
+?  > 
+< party
+> |  C  R ~A  N  E
+> |  M *A  G  I  C
+> |  B *A  C  O  N
+> | ~P *A  R  T *Y
+> 
+> Please enter your guess:
+?  > 
+< helpmepls
+> ERROR: Word is not 5 characters long.
+> 
+> Please enter your guess:
+?  > 
+< party
+> |  C  R ~A  N  E
+> |  M *A  G  I  C
+> |  B *A  C  O  N
+> | ~P *A  R  T *Y
+> | ~P *A  R  T *Y
+> 
+> Please enter your guess:
+?  > 
+< cable
+> |  C  R ~A  N  E
+> |  M *A  G  I  C
+> |  B *A  C  O  N
+> | ~P *A  R  T *Y
+> | ~P *A  R  T *Y
+> |  C *A  B  L  E
+> 
+> Oh no! You did not guess the word correctly! :(
+> The solution was: 'HAPPY'!

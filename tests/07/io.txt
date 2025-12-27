@@ -1,0 +1,38 @@
+> Welcome to Evolving Spelling Puzzle!
+> 
+> Please enter your guess:
+?  > 
+< black
+> |  B  [35mL[0m  A  [35mC[0m  K
+> 
+> Please enter your guess:
+?  > 
+< white
+> |  B  [35mL[0m  A  [35mC[0m  K
+> |  W  H  I  T  E
+> 
+> Please enter your guess:
+?  > 
+< coffe
+> |  B  [35mL[0m  A  [35mC[0m  K
+> |  W  H  I  T  E
+> |  [94mC[0m  [94mO[0m  F  F  E
+> 
+> Please enter your guess:
+?  > 
+< coald
+> |  B  [35mL[0m  A  [35mC[0m  K
+> |  W  H  I  T  E
+> |  [94mC[0m  [94mO[0m  F  F  E
+> |  [94mC[0m  [94mO[0m  A  [35mL[0m  D
+> 
+> Please enter your guess:
+?  > 
+< color
+> |  B  [35mL[0m  A  [35mC[0m  K
+> |  W  H  I  T  E
+> |  [94mC[0m  [94mO[0m  F  F  E
+> |  [94mC[0m  [94mO[0m  A  [35mL[0m  D
+> |  [94mC[0m  [94mO[0m  [94mL[0m  [94mO[0m  [94mR[0m
+> 
+> Good job! You solved this puzzle!

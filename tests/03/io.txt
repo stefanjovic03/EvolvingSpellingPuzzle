@@ -1,0 +1,8 @@
+> Welcome to Evolving Spelling Puzzle!
+> 
+> Please enter your guess:
+?  > 
+< snake
+> | *S *N *A *K *E
+> 
+> Good job! You solved this puzzle!

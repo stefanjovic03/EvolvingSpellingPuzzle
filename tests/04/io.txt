@@ -1,0 +1,19 @@
+> Welcome to Evolving Spelling Puzzle!
+> 
+> Please enter your guess:
+?  > 
+< keine Ahnung
+> ERROR: Word is not 5 characters long.
+> 
+> Please enter your guess:
+?  > 
+< ideas
+> |  I  D ~E  A ~S
+> 
+> Please enter your guess:
+?  > 
+< idk
+> ERROR: Word is not 5 characters long.
+> 
+> Please enter your guess:
+?  > 
